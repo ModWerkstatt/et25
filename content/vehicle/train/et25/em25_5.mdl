@@ -1502,12 +1502,12 @@ return {
 						loadConfigs = {
 							{ 
 								cargoEntry = { 
-									capacity = 72,
+									capacity = 92,
 									cargoTypeSet = { 
 										cargoClassesExcluded = { },
-										cargoClassesIncluded = { },
+										cargoClassesIncluded = { "PASSENGERS", },
 										cargoTypesExcluded = { },
-										cargoTypesIncluded = { "::/cargos/passengers/passengers.cargo", },
+										cargoTypesIncluded = { },
 									},
 									loadIndicator = "",
 									seats = { },

@@ -1759,18 +1759,18 @@ return {
 			transportVehicle = { 
 				arrivalDelay = 2083,
 				carrier = "RAIL",
-				comfortFactor = 0.4,
+				comfortFactor = 0.45,
 				compartments = {
 					{ 
 						loadConfigs = {
 							{ 
 								cargoEntry = { 
-									capacity = 88,
+									capacity = 90,
 									cargoTypeSet = { 
 										cargoClassesExcluded = { },
-										cargoClassesIncluded = { },
+										cargoClassesIncluded = { "PASSENGERS", },
 										cargoTypesExcluded = { },
-										cargoTypesIncluded = { "::/cargos/passengers/passengers.cargo", },
+										cargoTypesIncluded = { },
 									},
 									loadIndicator = "",
 									seats = { },
